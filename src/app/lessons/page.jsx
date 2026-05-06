@@ -74,9 +74,7 @@ export default function LessonsPage() {
       <div className="max-w-7xl mx-auto relative z-10 text-right">
         <div className="text-center mb-16">
           <div className="inline-block bg-white/60 dark:bg-slate-800/60 backdrop-blur-md px-6 py-2 rounded-full border border-slate-200 dark:border-slate-700 shadow-sm mb-6">
-            <p className="text-sm font-bold text-teal-700 dark:text-teal-400">
-               تحت إشراف: د. مروة عبد النبي & د. مها محمود
-            </p>
+          
           </div>
           <h1 className="text-4xl md:text-6xl font-black text-slate-900 dark:text-white mb-6 tracking-tight">
             فهرس الدروس التفاعلية

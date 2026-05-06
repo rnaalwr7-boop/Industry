@@ -1,216 +1,117 @@
-export default function AboutPage() {
-  const RANA_IMAGE =
-    "https://i.pinimg.com/736x/cb/bf/ba/cbbfba0c8f9c1f59e3f945ee33bf2264.jpg";
+"use client";
 
-  const UNIVERSITY_LOGO =
-    "https://upload.wikimedia.org/wikipedia/ar/0/03/Ain_Shams_University_Logo.png";
+import React from "react";
 
-  const FACULTY_LOGO = "https://sedu.asu.edu.eg/images/logo.png";
+export default function ProjectAboutPage() {
+  const RANA_IMAGE = "https://i.pinimg.com/736x/3f/97/20/3f9720c3eed3ca88000332939faff1bd.jpg";
 
-  const personalInfo = [
-    {
-      label: "القسم والشعبة",
-      value: "تكنولوجيا التعليم - معلم حاسب آلي",
-      color: "border-cyan-500 bg-cyan-50 text-cyan-700",
-    },
-    {
-      label: "التخصص الدقيق",
-      value: "تربية خاصة",
-      color: "border-orange-500 bg-orange-50 text-orange-700",
-    },
-    {
-      label: "الكلية والجامعة",
-      value: "التربية النوعية - عين شمس",
-      color: "border-green-500 bg-green-50 text-green-700",
-    },
-    {
-      label: "المستوى الدراسي",
-      value: "الفرقة الثالثة - 2026",
-      color: "border-purple-500 bg-purple-50 text-purple-700",
-    },
-  ];
-
-  const supervisors = [
-    {
-      name: "د/ مروة عبد النبي",
-      title: "أستاذ دكتور بقسم تكنولوجيا التعليم",
-      icon: "👩‍🏫",
-    },
-    {
-      name: "د/ مها محمود",
-      title: "أستاذ دكتور بقسم تكنولوجيا التعليم",
-      icon: "👩‍🏫",
-    },
+  const projectFeatures = [
+    { title: "تعلم تفاعلي", desc: "دروس مدعومة بالوسائط المتعددة لتبسيط مفاهيم التعدين.", icon: "💎" },
+    { title: "خرائط ذكية", desc: "تحديد أماكن الثروات المعدنية في الوطن العربي بشكل بصري.", icon: "🗺️" },
+    { title: "اختبارات فورية", desc: "قياس مستوى الطالب بعد كل وحدة تعليمية بشكل آلي.", icon: "📝" },
+    { title: "محتوى معتمد", desc: "مناهج مطابقة لمعايير وزارة التربية والتعليم المصرية.", icon: "✅" },
   ];
 
   return (
-    <main
-      dir="rtl"
-      className="min-h-screen bg-linear-to-br from-slate-100 via-cyan-50 to-slate-200 py-10 dark:from-slate-950 dark:via-slate-900 dark:to-cyan-950"
-    >
-      <div className="mx-auto w-full max-w-7xl px-5">
-        {/* Header */}
-        <section className="overflow-hidden rounded-4xl bg-linear-to-l from-cyan-700 via-blue-700 to-violet-700 p-8 text-white shadow-2xl md:p-12">
-          <div className="grid items-center gap-8 lg:grid-cols-3">
-            <div className="flex justify-center lg:justify-start">
-              <div className="rounded-3xl bg-white/15 p-4 backdrop-blur">
-                <img
-                  src={UNIVERSITY_LOGO}
-                  alt="جامعة عين شمس"
-                  className="h-24 w-24 object-contain"
+    // خلفية أزرق سماوي فاتح جداً ومنعش
+    <main dir="rtl" className="min-h-screen bg-[#f0f9ff] p-4 md:p-10 font-sans antialiased text-[#1e3a8a]">
+      <div className="mx-auto max-w-[1400px]">
+        
+        {/* --- Header: العنوان --- */}
+        <header className="flex flex-col items-center text-center bg-white/80 backdrop-blur-sm rounded-[3rem] p-10 shadow-lg border border-white mb-12">
+          <div className="bg-blue-600 p-5 rounded-3xl shadow-xl mb-6">
+              <span className="text-4xl text-white">🏭</span>
+          </div>
+          
+          <h1 className="text-4xl md:text-6xl font-black tracking-tight text-[#1e3a8a] mb-3">
+            منصة التعدين والصناعة
+          </h1>
+          <p className="text-blue-500 font-bold text-lg md:text-xl tracking-wide">
+            رحلة تعليمية تفاعلية لاستكشاف كنوز الوطن العربي
+          </p>
+        </header>
+
+        <div className="grid lg:grid-cols-12 gap-10">
+          
+          {/* --- الجانب الأيمن: البطاقة الشخصية (تم تفتيحها وتمييز الاسم) --- */}
+          <div className="lg:col-span-4">
+            <div className="bg-white rounded-[3rem] p-8 shadow-xl border border-blue-50 relative overflow-hidden">
+              {/* إطار الصورة */}
+              <div className="relative border-[10px] border-[#eff6ff] rounded-[2.5rem] overflow-hidden shadow-sm mb-8">
+                <img 
+                  src={RANA_IMAGE} 
+                  alt="رنا محمد" 
+                  className="w-full h-auto aspect-square object-cover"
                 />
               </div>
-            </div>
 
-            <div className="text-center">
-              <p className="mx-auto mb-4 w-fit rounded-full bg-white/15 px-5 py-2 text-sm font-black backdrop-blur">
-                مشروع مادة تكنولوجيا التعليم
-              </p>
-
-              <h1 className="text-4xl font-black leading-normal md:text-6xl">
-                بطاقة تعريفية
-              </h1>
-
-              <p className="mt-4 text-lg font-bold text-white/90 md:text-xl">
-                جامعة عين شمس - كلية التربية النوعية
-              </p>
-            </div>
-
-            <div className="flex justify-center lg:justify-end">
-              <div className="rounded-3xl bg-white/15 p-4 backdrop-blur">
-                <img
-                  src={FACULTY_LOGO}
-                  alt="كلية التربية النوعية"
-                  className="h-24 w-24 object-contain"
-                />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Main Card */}
-        <section className="mt-10 rounded-4xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-white/10 dark:bg-white/10 md:p-10">
-          <div className="grid items-center gap-10 lg:grid-cols-3">
-            {/* Image */}
-            <div className="flex justify-center">
-              <div className="rounded-4xl bg-linear-to-br from-cyan-100 via-white to-blue-100 p-4 shadow-xl dark:from-cyan-950 dark:via-slate-900 dark:to-blue-950">
-                <img
-                  src={RANA_IMAGE}
-                  alt="رنا محمد الأمير صالح"
-                  className="h-80 w-72 rounded-3xl border-4 border-cyan-600 object-cover shadow-xl"
-                />
-              </div>
-            </div>
-
-            {/* Info */}
-            <div className="lg:col-span-2">
-              <div className="text-center lg:text-right">
-                <p className="mx-auto inline-flex items-center gap-2 rounded-full bg-cyan-100 px-5 py-2 text-sm font-black text-cyan-700 dark:bg-cyan-950/60 dark:text-cyan-100 lg:mx-0">
-                  <span>👩‍🎓</span>
-                  <span>بيانات الطالبة</span>
-                </p>
-
-                <h2 className="mt-5 text-4xl font-black leading-normal text-slate-900 dark:text-white md:text-5xl">
-                  رنا محمد الأمير صالح
-                </h2>
-
-                <p className="mt-4 text-lg font-bold leading-8 text-slate-600 dark:text-slate-200">
-                  بطاقة تعريفية منظمة تعرض بيانات الطالبة والمشروع الدراسي
-                  بشكل واضح واحترافي.
-                </p>
-              </div>
-
-              <div className="mt-8 grid gap-5 sm:grid-cols-2">
-                {personalInfo.map((item) => (
-                  <div
-                    key={item.label}
-                    className={`rounded-3xl border-r-4 p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl dark:border-white/20 dark:bg-white/10 ${item.color}`}
-                  >
-                    <p className="text-sm font-black">{item.label}</p>
-
-                    <p className="mt-3 text-xl font-black leading-8 text-slate-900 dark:text-white">
-                      {item.value}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Supervisors Section */}
-        <section className="mt-10 rounded-4xl border border-slate-200 bg-white p-6 shadow-xl dark:border-white/10 dark:bg-white/10 md:p-10">
-          <div className="mb-8 flex flex-col gap-3 text-center md:flex-row md:items-center md:justify-between md:text-right">
-            <div>
-              <p className="mx-auto inline-flex items-center gap-2 rounded-full bg-blue-100 px-5 py-2 text-sm font-black text-blue-700 dark:bg-blue-950/60 dark:text-blue-100 md:mx-0">
-                <span>👨‍🏫</span>
-                <span>الإشراف العلمي</span>
-              </p>
-
-              <h3 className="mt-4 text-3xl font-black text-slate-900 dark:text-white">
-                تحت إشراف أعضاء هيئة التدريس
-              </h3>
-            </div>
-
-            <p className="text-base font-bold text-slate-500 dark:text-slate-300">
-              إشراف أكاديمي على المشروع التعليمي
-            </p>
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-2">
-            {supervisors.map((supervisor) => (
-              <div
-                key={supervisor.name}
-                className="flex items-center gap-5 rounded-4xl border border-cyan-100 bg-cyan-50 p-6 shadow-md transition hover:-translate-y-1 hover:shadow-xl dark:border-white/10 dark:bg-white/10"
-              >
-                <div className="grid h-20 w-20 shrink-0 place-items-center rounded-3xl bg-white text-5xl shadow-md dark:bg-white/15">
-                  {supervisor.icon}
-                </div>
-
+              <div className="space-y-6 text-center">
                 <div>
-                  <p className="text-2xl font-black text-slate-900 dark:text-white">
-                    {supervisor.name}
-                  </p>
-
-                  <p className="mt-2 text-base font-bold leading-7 text-slate-500 dark:text-slate-300">
-                    {supervisor.title}
-                  </p>
+                   <p className="text-blue-400 text-[11px] font-black uppercase tracking-widest mb-2">إعداد وتطوير</p>
+                   {/* تمييز الاسم بأيقونة */}
+                   <h3 className="text-2xl font-black text-[#1e3a8a] flex items-center justify-center gap-2">
+                     <span className="text-amber-500">✨</span>
+                     رنا محمد الأمير صالح
+                     <span className="text-amber-500">✨</span>
+                   </h3>
+                </div>
+                
+                {/* قسم تحت إشراف مع أيقونات بجانب الأسماء */}
+                <div className="bg-[#f8fbff] p-6 rounded-[2.5rem] border border-blue-100 shadow-inner">
+                   <p className="text-blue-300 text-[10px] font-black uppercase mb-5 text-center tracking-widest border-b border-blue-50 pb-2">
+                     تحت إشراف علمي
+                   </p>
+                   <div className="space-y-4">
+                      <div className="flex items-center justify-center gap-3 bg-white p-3 rounded-2xl border border-blue-50 shadow-sm">
+                        <span className="text-xl">👨‍🏫</span>
+                        <div className="text-right">
+                          <p className="text-[#1e3a8a] font-black text-base">د/ محمد عادل</p>
+                          <p className="text-blue-400 text-[9px] font-bold">تكنولوجيا التعليم</p>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-center gap-3 bg-white p-3 rounded-2xl border border-blue-50 shadow-sm">
+                        <span className="text-xl">👩‍🏫</span>
+                        <div className="text-right">
+                          <p className="text-[#1e3a8a] font-black text-base">د/ أمل حسان</p>
+                          <p className="text-blue-400 text-[9px] font-bold">تكنولوجيا التعليم</p>
+                        </div>
+                      </div>
+                   </div>
                 </div>
               </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Footer Logos */}
-        <section className="mt-10 rounded-4xl border border-slate-200 bg-white p-6 shadow-xl dark:border-white/10 dark:bg-white/10 md:p-8">
-          <div className="grid items-center gap-8 text-center md:grid-cols-3">
-            <div className="flex justify-center">
-              <img
-                src={UNIVERSITY_LOGO}
-                alt="جامعة عين شمس"
-                className="h-24 object-contain"
-              />
-            </div>
-
-            <div>
-              <p className="text-3xl font-black text-slate-800 dark:text-white">
-                مشروع التخرج الرقمي
-              </p>
-
-              <p className="mt-2 text-xl font-bold text-slate-500 dark:text-slate-300">
-                2026
-              </p>
-            </div>
-
-            <div className="flex justify-center">
-              <img
-                src={FACULTY_LOGO}
-                alt="كلية التربية النوعية"
-                className="h-24 object-contain"
-              />
             </div>
           </div>
-        </section>
+
+          {/* --- الجانب الأيسر: المحتوى --- */}
+          <div className="lg:col-span-8 space-y-8">
+            <div className="bg-white p-10 rounded-[3rem] shadow-md border border-blue-50">
+               <h2 className="text-3xl font-black text-[#1e3a8a] mb-6 flex items-center gap-3">
+                  <span className="w-2 h-8 bg-blue-600 rounded-full"></span>
+                  عن الموقع التعليمي
+               </h2>
+               <p className="text-slate-600 text-lg md:text-xl leading-relaxed font-bold">
+                 صُممت هذه المنصة لتكون دليلاً رقمياً شاملاً لطلاب الصف السادس الابتدائي، لتبسيط دراسة قطاعي التعدين والصناعة بأسلوب تفاعلي حديث.
+               </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6">
+              {projectFeatures.map((f, i) => (
+                <div key={i} className="bg-white p-8 rounded-[2.5rem] border border-blue-50 shadow-sm hover:border-blue-200 transition-all group">
+                   <div className="text-3xl mb-4 bg-blue-50 w-14 h-14 flex items-center justify-center rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition-all">
+                     {f.icon}
+                   </div>
+                   <h4 className="text-xl font-black text-[#1e3a8a] mb-2">{f.title}</h4>
+                   <p className="text-slate-500 text-sm font-bold">{f.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Footer */}
+        <footer className="mt-16 py-8 border-t border-blue-100 text-center text-[12px] font-black text-blue-300">
+          <p>جميع الحقوق محفوظة © 2026 - رنا محمد الأمير</p>
+        </footer>
       </div>
     </main>
   );

@@ -125,8 +125,8 @@ select {
   z-index: 50;
   border-bottom: 1px solid var(--border);
   background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(16px);
+backdrop-filter: blur(16px);
 }
 
 .dark .navbar {
@@ -300,8 +300,8 @@ select {
   border: 1px solid var(--border);
   background: var(--card);
   box-shadow: var(--shadow);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(16px);
+backdrop-filter: blur(16px);
 }
 
 .glass-strong {
@@ -477,7 +477,8 @@ select {
   color: var(--text);
   background: var(--card);
   border: 1px solid var(--border);
-  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+backdrop-filter: blur(16px);
 }
 
 /* =========================
@@ -716,7 +717,8 @@ textarea.input-field {
   margin-top: 60px;
   border-top: 1px solid var(--border);
   background: rgba(255, 255, 255, 0.55);
-  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+backdrop-filter: blur(16px);
 }
 
 .dark .footer {
